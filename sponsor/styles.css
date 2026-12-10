@@ -1073,25 +1073,12 @@ html.dark .theme-switch .icon-moon {
   margin-bottom: 0;
 }
 
-.spots-indicator {
+.availability-schedule {
   display: flex;
   flex-direction: column;
-  gap: 0.625rem;
+  gap: 1rem;
   padding-top: 1.25rem;
   border-top: 1px solid var(--border);
-}
-
-.spots-bars {
-  display: flex;
-  gap: 0.375rem;
-  max-width: 240px;
-}
-
-.spot-segment {
-  flex: 1;
-  height: 8px;
-  border-radius: var(--radius-pill);
-  background-color: var(--brand-orange);
 }
 
 .spots-text {
@@ -1099,6 +1086,47 @@ html.dark .theme-switch .icon-moon {
   font-size: var(--text-body);
   font-weight: 700;
   color: var(--text-primary);
+}
+
+.months-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 440px;
+}
+
+.month-slot {
+  padding-top: 0.625rem;
+  border-top: 3px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.1875rem;
+}
+
+.month-slot.is-open {
+  border-top-color: var(--brand-orange);
+}
+
+.month-name {
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.month-slot.is-full .month-name {
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+.month-status {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.month-slot.is-open .month-status {
+  color: var(--orange-text);
 }
 
 .pricing-offer {
